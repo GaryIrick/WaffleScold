@@ -1,4 +1,4 @@
-## Interface: 110002
+## Interface: 120000
 ## Title: WaffleScold
 ## Notes: Check for missing gems in neck and ring slots.
 ## Author: Rackham
